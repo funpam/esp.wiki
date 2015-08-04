@@ -1,2 +1,2 @@
-#ESP2866 obwody drukowane i przykłady zastosowań
+#ESP2866 płytka startowa i przykłady zastosowań
 
