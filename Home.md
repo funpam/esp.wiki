@@ -8,6 +8,19 @@ Przy wgrywaniu nowego firmware trzeba podać na port GPIO0 niski poziom. Do tego
 ###Komunikacja z UART
 Złącze JP3 służy do bezpośredniej komunikacji szeregowej z modułem ESP. Rozstaw nóżek odpowiada popularnemu konwerterowi USB/RS: FTDI232. Płytka konwertuje napięcia na złączu szeregowym do 3.3V, więc można bez obaw podłączać sygnały o napięciu 5V.
 
+###Opis złącz
+Złącze | Przeznaczenie
+------ | -------------
+JP1 | Content cell 2
+JP2 | Content column 2
+JP3 | Content column 2
+JP4, JP5 | Content column 2
+JP2 | Content column 2
+JP2 | Content column 2
+JP2 | Content column 2
+JP2 | Content column 2
+
+
 ##Podłączenie płytki
 ##Ładowanie firmware
 ##Załadowanie programu
