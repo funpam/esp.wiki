@@ -1,4 +1,5 @@
 #Zaczynamy
+##Co na płytce
 ##Podłączenie płytki
 ##Ładowanie firmware
 ##Załadowanie programu
