@@ -9,16 +9,16 @@ Przy wgrywaniu nowego firmware trzeba podać na port GPIO0 niski poziom. Do tego
 Złącze JP3 służy do bezpośredniej komunikacji szeregowej z modułem ESP. Rozstaw nóżek odpowiada popularnemu konwerterowi USB/RS: FTDI232. Płytka konwertuje napięcia na złączu szeregowym do 3.3V, więc można bez obaw podłączać sygnały o napięciu 5V.
 
 ###Opis złącz
-Złącze | Przeznaczenie
------- | -------------
-JP1 | Content cell 2
-JP2 | Content column 2
-JP3 | Content column 2
-JP4, JP5 | Content column 2
-JP2 | Content column 2
-JP2 | Content column 2
-JP2 | Content column 2
-JP2 | Content column 2
+Złącze   | Przeznaczenie
+-------- | -------------
+JP1      | Podłączone do portu GPIO00. Zwarte pozwala przejść w tryb wgrywania firmware
+JP2      | Podłączone do portu GPIO02. Dedykowane pod magistralę 1Wire
+JP3      | UART. Port Szeregowy toleruje napięcia +5V i +3,3V. Rozstaw nóżek zgodny z modułem FTDI232.
+JP4, JP5 | Podłączone bezpośrednio do UART modułu ESP2866. Akceptuje tylko napięcia +3.3V
+JP6      | Porty GPIO, poziomy logiczne +5V
+JP7      | Porty GPIO, poziomy logiczne +3.3V
+JP8      | JP8 
+JP9      | Content column 2
 
 
 ##Podłączenie płytki
