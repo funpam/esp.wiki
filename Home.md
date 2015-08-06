@@ -1,4 +1,5 @@
 #Zaczynamy
+Za chwilę poznasz co znajduje się na płytce. Jak ją podłączyć. Jak uruchomić pierwszy program. Potem przejdziesz do bardziej zaawansowanych zagadnień. Baw się dobrze z ESP2866 i płytkami [FUNPAM](http://www.pamjgora.pl/sklep/index.php/produkt/plytka-startowa-do-modulu-esp8266-012)!
 ##Co na płytce
 ###Opis złącz
 Złącze   | Przeznaczenie
