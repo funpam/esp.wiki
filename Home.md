@@ -1,13 +1,5 @@
 #Zaczynamy
 ##Co na płytce
-###Zasilanie
-Płytka jest zasilania przez standardowe złącze microUSB. Moduł ESP jest zasilany stabilizowanym napięciem +3,3V. Każdy port modułu ESP2866 jest wyprowadzony na złącza GPIO w wersji 5V (złącze JP6) oraz w wersji 3,3V (złącze JP7). 
-###Porty wej/wyj (GPIO)
-Dodatkowo port GPIO2 ma osobne złącze (JP2) przeznaczone do podłączenia urządzeń na magistrali 1WIRE. 
-Przy wgrywaniu nowego firmware trzeba podać na port GPIO0 niski poziom. Do tego przewidziano złącze JP1. Złącze JP8 jest podłączone do portu GPIO04 dodane aby łatwo podłączyć przycisk sterujący.
-###Komunikacja z UART
-Złącze JP3 służy do bezpośredniej komunikacji szeregowej z modułem ESP. Rozstaw nóżek odpowiada popularnemu konwerterowi USB/RS: FTDI232. Płytka konwertuje napięcia na złączu szeregowym do 3.3V, więc można bez obaw podłączać sygnały o napięciu 5V.
-
 ###Opis złącz
 Złącze   | Przeznaczenie
 -------- | -------------
@@ -19,6 +11,22 @@ JP6      | Porty GPIO, poziomy logiczne +5V
 JP7      | Porty GPIO, poziomy logiczne +3.3V
 JP8      | Podłączony do GPIO04. Przeznaczony do podłączenia przycisku, przełącznika itp.
 JP9      | Port analogowo cyfrowy
+
+###Zasilanie
+Płytka jest zasilania przez standardowe złącze microUSB. Moduł ESP jest zasilany stabilizowanym napięciem +3,3V. 
+###Porty wej/wyj (GPIO)
+Każdy port modułu ESP2866 jest wyprowadzony na złącza GPIO w wersji 5V (złącze JP6) oraz w wersji 3,3V (złącze JP7). 
+
+
+Złącze JP6   | Przeznaczenie
+------------ | -------------
+JP1          | Podłączone do portu GPIO00. Zwarte pozwala przejść w tryb wgrywania firmware
+JP2          | Podłączone do portu GPIO02. Dedykowane pod magistralę 1Wire
+
+Dodatkowo port GPIO2 ma osobne złącze (JP2) przeznaczone do podłączenia urządzeń na magistrali 1WIRE. 
+Przy wgrywaniu nowego firmware trzeba podać na port GPIO0 niski poziom. Do tego przewidziano złącze JP1. Złącze JP8 jest podłączone do portu GPIO04 dodane aby łatwo podłączyć przycisk sterujący.
+###Komunikacja z UART
+Złącze JP3 służy do bezpośredniej komunikacji szeregowej z modułem ESP. Rozstaw nóżek odpowiada popularnemu konwerterowi USB/RS: FTDI232. Płytka konwertuje napięcia na złączu szeregowym do 3.3V, więc można bez obaw podłączać sygnały o napięciu 5V.
 
 
 ##Podłączenie płytki
