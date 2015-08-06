@@ -17,8 +17,8 @@ JP3      | UART. Port Szeregowy toleruje napięcia +5V i +3,3V. Rozstaw nóżek 
 JP4, JP5 | Podłączone bezpośrednio do UART modułu ESP2866. Akceptuje tylko napięcia +3.3V
 JP6      | Porty GPIO, poziomy logiczne +5V
 JP7      | Porty GPIO, poziomy logiczne +3.3V
-JP8      | JP8 
-JP9      | Content column 2
+JP8      | Podłączony do GPIO04. Przeznaczony do podłączenia przycisku, przełącznika itp.
+JP9      | Port analogowo cyfrowy
 
 
 ##Podłączenie płytki
