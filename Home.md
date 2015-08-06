@@ -17,11 +17,17 @@ Płytka jest zasilania przez standardowe złącze microUSB. Moduł ESP jest zasi
 ###Porty wej/wyj (GPIO)
 Każdy port modułu ESP2866 jest wyprowadzony na złącza GPIO w wersji 5V (złącze JP6) oraz w wersji 3,3V (złącze JP7). 
 
+Numeracje złącz liczymy od lewej do prawej, w rzędach.
 
-Złącze JP6   | Przeznaczenie
------------- | -------------
-JP1          | Podłączone do portu GPIO00. Zwarte pozwala przejść w tryb wgrywania firmware
-JP2          | Podłączone do portu GPIO02. Dedykowane pod magistralę 1Wire
+Złącze JP6 | Przeznaczenie
+---------- | -------------
+1          | GPIO14
+2          | GPIO12
+3          | GPIO13
+4          | GPIO04
+5          | GPIO05
+6          | GPIO00
+7-12       | GND
 
 Dodatkowo port GPIO2 ma osobne złącze (JP2) przeznaczone do podłączenia urządzeń na magistrali 1WIRE. 
 Przy wgrywaniu nowego firmware trzeba podać na port GPIO0 niski poziom. Do tego przewidziano złącze JP1. Złącze JP8 jest podłączone do portu GPIO04 dodane aby łatwo podłączyć przycisk sterujący.
