@@ -41,11 +41,10 @@ Złącze JP6 GPIO +3.3V | Przeznaczenie
 6          | GPIO00
 
 
-Dodatkowo port GPIO2 ma osobne złącze (JP2) przeznaczone do podłączenia urządzeń na magistrali 1WIRE. 
+Port GPIO2 ma osobne złącze (JP2) przeznaczone do podłączenia urządzeń na magistrali 1WIRE. 
 Przy wgrywaniu nowego firmware trzeba podać na port GPIO0 niski poziom. Do tego przewidziano złącze JP1. Złącze JP8 jest podłączone do portu GPIO04 dodane aby łatwo podłączyć przycisk sterujący.
 ###Komunikacja z UART
 Złącze JP3 służy do bezpośredniej komunikacji szeregowej z modułem ESP. Rozstaw nóżek odpowiada popularnemu konwerterowi USB/RS: FTDI232. Płytka konwertuje napięcia na złączu szeregowym do 3.3V, więc można bez obaw podłączać sygnały o napięciu 5V.
-
 
 ##Podłączenie płytki
 ##Ładowanie firmware
