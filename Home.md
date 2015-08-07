@@ -1,5 +1,6 @@
 #Zaczynamy
-Za chwilę poznasz co znajduje się na płytce. Jak ją podłączyć. Jak uruchomić pierwszy program. Potem przejdziesz do bardziej zaawansowanych zagadnień. Baw się dobrze z ESP2866 i płytkami [FUNPAM](http://www.pamjgora.pl/sklep/index.php/produkt/plytka-startowa-do-modulu-esp8266-012)!
+Za chwilę poznasz co znajduje się na płytce. Jak ją podłączyć oraz jak uruchomić swój pierwszy program. Potem przejdziesz do bardziej zaawansowanych zagadnień. Baw się dobrze z ESP2866 i płytkami [FUNPAM](http://www.pamjgora.pl/sklep/index.php/produkt/plytka-startowa-do-modulu-esp8266-012)!
+
 ##Co na płytce
 ###Opis złącz
 Złącze   | Przeznaczenie
@@ -14,9 +15,10 @@ JP8      | Podłączony do GPIO04. Przeznaczony do podłączenia przycisku, prze
 JP9      | Port analogowo cyfrowy
 
 ###Zasilanie
-Płytka jest zasilania przez standardowe złącze microUSB. Moduł ESP jest zasilany stabilizowanym napięciem +3,3V. 
+Płytka jest zasilania przez standardowe złącze microUSB. Napięciem +5V. Sam moduł ESP jest zasilany stabilizowanym napięciem +3,3V. 
+
 ###Porty wej/wyj (GPIO)
-Każdy port modułu ESP2866 jest wyprowadzony na złącza GPIO w wersji 5V (złącze JP6) oraz w wersji 3,3V (złącze JP7). 
+Porty modułu ESP2866 są wyprowadzone na złącza GPIO w wersji 5V (złącze JP6) oraz w wersji 3,3V (złącze JP7). 
 
 Numeracje złącz liczymy od lewej do prawej, w rzędach.
 
@@ -43,7 +45,11 @@ Złącze JP6 GPIO +3.3V | Przeznaczenie
 
 
 Port GPIO2 ma osobne złącze (JP2) przeznaczone do podłączenia urządzeń na magistrali 1WIRE. 
-Przy wgrywaniu nowego firmware trzeba podać na port GPIO0 niski poziom. Do tego przewidziano złącze JP1. Złącze JP8 jest podłączone do portu GPIO04 dodane aby łatwo podłączyć przycisk sterujący.
+
+Przy wgrywaniu nowego firmware, do modułu ESP2866, trzeba podać na port GPIO0 niski poziom. Do tego przewidziano złącze JP1. Przy zwartym złączu, po restarcie, będzie można załadować nowy firmware. 
+
+Złącze JP8 jest podłączone do portu GPIO04. Jest dodane aby łatwo podłączyć przycisk sterujący.
+
 ###Komunikacja z UART
 Złącze JP3 służy do bezpośredniej komunikacji szeregowej z modułem ESP. Rozstaw nóżek odpowiada popularnemu konwerterowi USB/RS: FTDI232. Płytka konwertuje napięcia na złączu szeregowym do 3.3V, więc można bez obaw podłączać sygnały o napięciu 5V.
 
