@@ -109,8 +109,17 @@ Możesz także skorzystać z gotowego programu init.lua dostępnego w naszym rep
 
 #Projekty
 ##Podstawowa konfiguracja modułu WIFI
-Sposobów konfiguracji modułu ESP2866 jest wiele. Najprostszy to 
-##Zdalna konfiguracja parametrów WIFI modułu ESP
+Sposobów konfiguracji modułu ESP2866 jest wiele. Najprostszy to skonfigurowanie parametrów w samym programie LuaLoader:
+
+![screenshot 526](https://cloud.githubusercontent.com/assets/13647476/9152198/fe454dda-3e1e-11e5-9e29-7fee81ace088.png)
+
+Przygotowaliśmy dla Ciebie bardziej uniwersalne rozwiązanie. Po restarcie modułu, dobrze by było aby program który napisałeś, automatycznie się uruchomił. Wystarczy nazwać go init.lua. Problem gdy program ma błędy i moduł sam się restartuje. Ciężko jest wtedy wyjść z takiej pętli. Przygotowaliśmy dla Ciebie wersję init.lua dzięki której będziesz mógł skonfigurować parametry WIFI oraz w wygodny sposób będziesz mógł zatrzymać moduł po restarcie. Program umożliwia też przejście w tryb konfiguracji przez WWW, ale o tym w kolejnej sekcji... Poniżej procedura jak załadować plik init.lua:
+
+Już niebawem.
+
+* 
+
+##Konfiguracja parametrów WIFI modułu ESP przez stronę WWW
 Już niebawem
 ##Pomiar temperatury
 Już niebawem
