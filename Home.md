@@ -97,11 +97,12 @@ Po ok. minucie firmware powinien się wgrać.
 ##Ładowanie programu
 Proces ładowania programu pokażemy na przykładzie programu [LuaLoader](http://benlo.com/esp8266/) to ściągnięcia [z tej strony](http://benlo.com/esp8266/LuaLoader.zip)
 
-* Upewnij się że kownerter jest podłączony, płytka jest zasilana, złącze JP1 jest rozwarte.
+* Upewnij się że konwerter jest podłączony, płytka jest zasilana, złącze JP1 jest rozwarte.
 * Uruchom program LuaLoader
 
 ![screenshot 524](https://cloud.githubusercontent.com/assets/13647476/9151919/c2311080-3e15-11e5-9c50-e4a7743db559.png)
 
+* Jeżeli uruchamiasz program pierwszy raz, skonfiguruj prawidłowo port szeregowy na którym pracuje konwerter. W menu 'Settings' wybierz 'Serial Advanced Settings' i tam wybierz odpowiedni port. Reszty parametrów nie musisz ustawiać.
 * Wybierz program który chcesz załadować wciskając przycisk Upload File...
 * Uruchom program wciskając przycisk dofile.
 
