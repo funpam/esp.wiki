@@ -90,7 +90,7 @@ Proces ładowania programu pokażemy na przykładzie programu [LuaLoader](http:/
 * Upewnij się że konwerter jest podłączony do złacza JP3 , płytka jest zasilana, złącze JP1 jest rozwarte. Port szeregowy od konwertera USB/UART nie jest używany przez inny program (np. firmware loader).
 * Uruchom program LuaLoader
 
-![screenshot 524](https://cloud.githubusercontent.com/assets/13647476/9151919/c2311080-3e15-11e5-9c50-e4a7743db559.png)
+![screenshot 525](https://cloud.githubusercontent.com/assets/13647476/9152194/c66d5358-3e1e-11e5-9ad7-89d60b2e760d.png)
 
 * Jeżeli uruchamiasz program pierwszy raz, skonfiguruj prawidłowo port szeregowy na którym pracuje konwerter. W menu 'Settings' wybierz 'Serial Advanced Settings' i tam wybierz odpowiedni port. Reszty parametrów nie musisz ustawiać.
 * Podłącz program LuaLoader do portu szeregowego (wybierz z menu opcję 'Connect')
@@ -109,7 +109,7 @@ Możesz także skorzystać z gotowego programu init.lua dostępnego w naszym rep
 
 #Projekty
 ##Podstawowa konfiguracja modułu WIFI
-Już niebawem
+Sposobów konfiguracji modułu ESP2866 jest wiele. Najprostszy to 
 ##Zdalna konfiguracja parametrów WIFI modułu ESP
 Już niebawem
 ##Pomiar temperatury
