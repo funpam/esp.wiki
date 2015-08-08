@@ -82,7 +82,7 @@ Po ok. minucie firmware powinien się wgrać.
 ![screenshot 523](https://cloud.githubusercontent.com/assets/13647476/9151881/7f4c163a-3e14-11e5-8665-f547b40e3bd3.png)
 
 * Odłącz zasilanie i rozewrzyj złącze JP1.
-* Podłącz ponownie zasilanie.
+* Podłącz ponownie zasilanie. Płytka jest gotowa do pracy.
 
 ##Podłączenie płytki
 
@@ -95,7 +95,12 @@ Po ok. minucie firmware powinien się wgrać.
 
 
 ##Ładowanie programu
-Proces ładowania programu pokażemy na przykładzie programu LuaLoader
+Proces ładowania programu pokażemy na przykładzie programu [LuaLoader](http://benlo.com/esp8266/) to ściągnięcia [z tej strony](http://benlo.com/esp8266/LuaLoader.zip)
+
+* Uruchom program LuaLoader
+
+![screenshot 524](https://cloud.githubusercontent.com/assets/13647476/9151919/c2311080-3e15-11e5-9c50-e4a7743db559.png)
+
 
 * Załaduj program
 * Uruchom program
