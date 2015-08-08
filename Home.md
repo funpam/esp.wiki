@@ -97,20 +97,16 @@ Po ok. minucie firmware powinien się wgrać.
 ##Ładowanie programu
 Proces ładowania programu pokażemy na przykładzie programu [LuaLoader](http://benlo.com/esp8266/) to ściągnięcia [z tej strony](http://benlo.com/esp8266/LuaLoader.zip)
 
+* Upewnij się że kownerter jest podłączony, płytka jest zasilana, złącze JP1 jest rozwarte.
 * Uruchom program LuaLoader
 
 ![screenshot 524](https://cloud.githubusercontent.com/assets/13647476/9151919/c2311080-3e15-11e5-9c50-e4a7743db559.png)
 
+* Wybierz program który chcesz załadować wciskając przycisk Upload File...
+* Uruchom program wciskając przycisk dofile.
 
-* Załaduj program
-* Uruchom program
-
-W przypadku większych programów:
-
-* Zrestartuj moduł ESP
-* Zatrzymaj liczniki
-* Załaduj program
-* Uruchom program
+Jeżeli na płytce pracował jakiś program, należy wcześniej zrestartować moduł (przycisk Restart).
+Jeżeli używasz naszej wersji init.lua po restarcie zatrzymaj liczniki (przycisk tmr.stop). 
 
 ##Automatyczne uruchamianie programu
 Jeżeli chcesz aby Twój program został załadowany po restarcie modułu, nazwij go init.lua.
