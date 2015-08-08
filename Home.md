@@ -56,12 +56,12 @@ Złącze JP3 służy do bezpośredniej komunikacji szeregowej z modułem ESP. Ro
 ![FTDI232](https://cloud.githubusercontent.com/assets/13647476/9151709/aedfebfe-3e0c-11e5-8f63-59ffa0db35d1.png)
 
 ##Załadowanie nowego firmware (opcja)
-Moduły ESP2866 mogą mieć zainstalowany różny firmware. Nie jest wymagana jakaś specjalna wersja aby używać płytki w swoich projektach. Jeżeli jednak chcesz skorzystać ze źródeł programów z tej strony, proponujemy zainstalować przygotowany firmware. Programy były testowane właśnie na nim. Możesz także sam przygotować swój firmware. 
+Moduły ESP2866 w zależności od dostawcy mogą mieć zainstalowany różny firmware. Nie jest wymagana jakaś specjalna wersja aby używać płytki funpam w swoich projektach. Jeżeli jednak chcesz skorzystać ze źródeł programów z tej strony, proponujemy zainstalować przygotowany firmware. Programy były testowane właśnie na nim.
 
 * Ściągnij program do ładowania firmware z [tej strony](https://github.com/nodemcu/nodemcu-flasher/raw/master/Win64/Release/ESP8266Flasher.exe).
 * [Pobierz firmware](https://github.com/funpam/esp/raw/master/firmware/nodemcu-master-9-modules-2015-07-11-20-51-48-float.bin).
 * Podłącz konwerter USB/UART do złącza JP3. Jeden ze skrajnych pinów konwertera to GND, znajdź GND na złączu JP3 i prawidłowo zamocuj kownerter w złączu JP3. 
-* Podłacz konwerterm kablem USB do komputera.
+* Podłącz konwerter kablem USB do komputera.
 * Zewrzyj złącze JP1.
 * Podłącz zasilanie do płytki. Zielona dioda +3.3V na płytce powinna się zaświecić.
 * Uruchom program do ładownia firmware.
@@ -84,25 +84,16 @@ Po ok. minucie firmware powinien się wgrać.
 * Odłącz zasilanie i rozewrzyj złącze JP1.
 * Podłącz ponownie zasilanie. Płytka jest gotowa do pracy.
 
-##Podłączenie płytki
-
-* Zainstaluj na komputerze program do komunikacji z modułami ESP2866. Dalsze kroki będą pokazane na przykładzie programu LuaLoader
-* Podłącz konwerter USB/UART do złącza JP3. Płytka była testowana z konwerterem: FTDI232. Złącze miniUSB konwertera podłącz do komputera
-* Uruchom program LuaLoader, wybierz odpowiedni port szeregowy i naciśnij connect.
-* Podłącz zasilanie (z portu USB/zewnętrznego zasilacza) do portu microUSB na płytce.
-* Powinieneś zobaczyć jakieś znaczki na konsoli w programie (w zależności od wersji firmware zainstalowanym na module ESP2866).
-* 
-
-
-##Ładowanie programu
+##Podłączenie płytki i załadowanie programu
 Proces ładowania programu pokażemy na przykładzie programu [LuaLoader](http://benlo.com/esp8266/) to ściągnięcia [z tej strony](http://benlo.com/esp8266/LuaLoader.zip)
 
-* Upewnij się że konwerter jest podłączony, płytka jest zasilana, złącze JP1 jest rozwarte.
+* Upewnij się że konwerter jest podłączony do złacza JP3 , płytka jest zasilana, złącze JP1 jest rozwarte. Port szeregowy od konwertera USB/UART nie jest używany przez inny program (np. firmware loader).
 * Uruchom program LuaLoader
 
 ![screenshot 524](https://cloud.githubusercontent.com/assets/13647476/9151919/c2311080-3e15-11e5-9c50-e4a7743db559.png)
 
 * Jeżeli uruchamiasz program pierwszy raz, skonfiguruj prawidłowo port szeregowy na którym pracuje konwerter. W menu 'Settings' wybierz 'Serial Advanced Settings' i tam wybierz odpowiedni port. Reszty parametrów nie musisz ustawiać.
+* Podłącz program LuaLoader do portu szeregowego (wybierz z menu opcję 'Connect')
 * Wybierz program który chcesz załadować wciskając przycisk Upload File...
 * Uruchom program wciskając przycisk dofile.
 
@@ -111,15 +102,17 @@ Jeżeli używasz naszej wersji init.lua po restarcie zatrzymaj liczniki (przycis
 
 ##Automatyczne uruchamianie programu
 Jeżeli chcesz aby Twój program został załadowany po restarcie modułu, nazwij go init.lua.
-Możesz także skorzystać z gotowego programu init.lua. 
+Możesz także skorzystać z gotowego programu init.lua dostępnego w naszym repozytorium.
 
 *Załaduj wcześniej swój program (ale go nie uruchamiaj). 
 *Zmień w pliku init.lua nazwę programu który należy uruchomić.
 
 #Projekty
-##Pomiar temperatury
+##Podstawowa konfiguracja modułu WIFI
 Już niebawem
 ##Zdalna konfiguracja parametrów WIFI modułu ESP
+Już niebawem
+##Pomiar temperatury
 Już niebawem
 ##Przesyłanie danych telemetrycznych
 Już niebawem
