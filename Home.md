@@ -53,10 +53,54 @@ Złącze JP8 jest podłączone do portu GPIO04. Jest dodane aby łatwo podłącz
 ###Komunikacja z UART
 Złącze JP3 służy do bezpośredniej komunikacji szeregowej z modułem ESP. Rozstaw nóżek odpowiada popularnemu konwerterowi USB/RS: FTDI232. Płytka konwertuje napięcia na złączu szeregowym do 3.3V, więc można bez obaw podłączać sygnały o napięciu 5V.
 
+##Załadowanie nowego firmware (opcja)
+Moduły ESP2866 mogą mieć zainstalowany różny firmware. Nie jest wymagana jakaś specjalna wersja aby używać płytki w swoich projektach. Jeżeli jednak chcesz skorzystać ze źródeł programów z tej strony, proponujemy zainstalować przygotowany firmware. Programy były testowane właśnie na nim. Możesz także sam przygotować swój firmware. 
+
+* Ściągnij program do ładowania firmware z tej strony lub z tej.
+* Pobierz firmware.
+* Podłącz konwerter USB/UART do złącza JP3.
+* Zewrzyj złącze JP1.
+* Podłącz zasilanie do płytki. 
+* Uruchom program do ładownia firmware.
+* Wybierz prawidłowy firmware. Pamiętaj o odpowiednim zaznaczeniu checkboxów (jak na zdjęciu poniżej).
+* Wciśnij button: ..... najpierw program rozpozna moduł ESP, a potem zacznie ładować program. Po ok. minucie firmware powinien się wgrać. Przeczytaj jeżeli coś poszło nie tak.
+* Odłącz zasilanie i rozewrzyj złącze JP1.
+* Podłącz ponownie zasilanie.
+
 ##Podłączenie płytki
-##Ładowanie firmware
-##Załadowanie programu
+
+* Zainstaluj na komputerze program do komunikacji z modułami ESP2866. Dalsze kroki będą pokazane na przykładzie programu LuaLoader
+* Podłącz konwerter USB/UART do złącza JP3. Płytka była testowana z konwerterem: FTDI232. Złącze miniUSB konwertera podłącz do komputera
+* Uruchom program LuaLoader, wybierz odpowiedni port szeregowy i naciśnij connect.
+* Podłącz zasilanie (z portu USB/zewnętrznego zasilacza) do portu microUSB na płytce.
+* Powinieneś zobaczyć jakieś znaczki na konsoli w programie (w zależności od wersji firmware zainstalowanym na module ESP2866).
+* 
+
+
+##Ładowanie programu
+Proces ładowania programu pokażemy na przykładzie programu LuaLoader
+
+* Załaduj program
+* Uruchom program
+
+W przypadku większych programów:
+
+* Zrestartuj moduł ESP
+* Zatrzymaj liczniki
+* Załaduj program
+* Uruchom program
+
+##Automatyczne uruchamianie programu
+Jeżeli chcesz aby Twój program został załadowany po restarcie modułu, nazwij go init.lua.
+Możesz także skorzystać z gotowego programu init.lua. 
+
+*Załaduj wcześniej swój program (ale go nie uruchamiaj). 
+*Zmień w pliku init.lua nazwę programu który należy uruchomić.
+
 #Projekty
 ##Pomiar temperatury
+Już niebawem
 ##Zdalna konfiguracja parametrów WIFI modułu ESP
-##Przesyłanie danych telemetrycznych do internetu
+Już niebawem
+##Przesyłanie danych telemetrycznych
+Już niebawem
