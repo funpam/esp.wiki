@@ -66,7 +66,12 @@ Moduły ESP2866 mogą mieć zainstalowany różny firmware. Nie jest wymagana ja
 * Podłącz zasilanie do płytki. Zielona dioda +3.3V na płytce powinna się zaświecić.
 * Uruchom program do ładownia firmware.
 
-* Wybierz prawidłowy firmware. Pamiętaj o odpowiednim zaznaczeniu checkboxów (jak na zdjęciu poniżej).
+![firmware loader](https://cloud.githubusercontent.com/assets/13647476/9151815/b8b0f6fa-3e11-11e5-9155-ad99ed31d1de.png)
+
+* Wejdź do zakładki 'Config', wybierz wcześniej ściągnięty firmware klikając na ikonkę koła zębatego (w drugiej linii). Zaznacz checkbox z drugiej linii (jak na zdjęciu poniżej).
+
+![screenshot 519](https://cloud.githubusercontent.com/assets/13647476/9151839/da4b8ea0-3e12-11e5-8b29-10be5442904b.png)
+
 * Wciśnij button: ..... najpierw program rozpozna moduł ESP, a potem zacznie ładować program. Po ok. minucie firmware powinien się wgrać. Przeczytaj jeżeli coś poszło nie tak.
 * Odłącz zasilanie i rozewrzyj złącze JP1.
 * Podłącz ponownie zasilanie.
