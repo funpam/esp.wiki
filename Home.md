@@ -59,7 +59,7 @@ Złącze JP3 służy do bezpośredniej komunikacji szeregowej z modułem ESP. Ro
 Moduły ESP2866 mogą mieć zainstalowany różny firmware. Nie jest wymagana jakaś specjalna wersja aby używać płytki w swoich projektach. Jeżeli jednak chcesz skorzystać ze źródeł programów z tej strony, proponujemy zainstalować przygotowany firmware. Programy były testowane właśnie na nim. Możesz także sam przygotować swój firmware. 
 
 * Ściągnij program do ładowania firmware z tej strony lub z tej.
-* Pobierz firmware.
+* [Pobierz firmware](https://github.com/funpam/esp/raw/master/firmware/nodemcu-master-9-modules-2015-07-11-20-51-48-float.bin).
 * Podłącz konwerter USB/UART do złącza JP3.
 * Zewrzyj złącze JP1.
 * Podłącz zasilanie do płytki. 
