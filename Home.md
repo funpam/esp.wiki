@@ -58,12 +58,14 @@ Złącze JP3 służy do bezpośredniej komunikacji szeregowej z modułem ESP. Ro
 ##Załadowanie nowego firmware (opcja)
 Moduły ESP2866 mogą mieć zainstalowany różny firmware. Nie jest wymagana jakaś specjalna wersja aby używać płytki w swoich projektach. Jeżeli jednak chcesz skorzystać ze źródeł programów z tej strony, proponujemy zainstalować przygotowany firmware. Programy były testowane właśnie na nim. Możesz także sam przygotować swój firmware. 
 
-* Ściągnij program do ładowania firmware z tej strony lub z tej.
+* Ściągnij program do ładowania firmware z [tej strony](https://github.com/nodemcu/nodemcu-flasher/raw/master/Win64/Release/ESP8266Flasher.exe).
 * [Pobierz firmware](https://github.com/funpam/esp/raw/master/firmware/nodemcu-master-9-modules-2015-07-11-20-51-48-float.bin).
-* Podłącz konwerter USB/UART do złącza JP3.
+* Podłącz konwerter USB/UART do złącza JP3. Jeden ze skrajnych pinów konwertera to GND, znajdź GND na złączu JP3 i prawidłowo zamocuj kownerter w złączu JP3. 
+* Podłacz konwerterm kablem USB do komputera.
 * Zewrzyj złącze JP1.
-* Podłącz zasilanie do płytki. 
+* Podłącz zasilanie do płytki. Zielona dioda +3.3V na płytce powinna się zaświecić.
 * Uruchom program do ładownia firmware.
+
 * Wybierz prawidłowy firmware. Pamiętaj o odpowiednim zaznaczeniu checkboxów (jak na zdjęciu poniżej).
 * Wciśnij button: ..... najpierw program rozpozna moduł ESP, a potem zacznie ładować program. Po ok. minucie firmware powinien się wgrać. Przeczytaj jeżeli coś poszło nie tak.
 * Odłącz zasilanie i rozewrzyj złącze JP1.
