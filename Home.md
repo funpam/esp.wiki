@@ -95,7 +95,8 @@ Proces ładowania programu pokażemy na przykładzie programu [LuaLoader](http:/
 * Jeżeli uruchamiasz program pierwszy raz, skonfiguruj prawidłowo port szeregowy na którym pracuje konwerter. W menu 'Settings' wybierz 'Serial Advanced Settings' i tam wybierz odpowiedni port. Reszty parametrów nie musisz ustawiać.
 * Podłącz program LuaLoader do portu szeregowego (wybierz z menu opcję 'Connect')
 * Wybierz program który chcesz załadować wciskając przycisk Upload File...
-* Uruchom program wciskając przycisk dofile.
+* Uruchom program wciskając przycisk dofile. 
+Potrenuj procedurę powyżej wgrywając plik [blinkLed.lua](https://github.com/funpam/esp/raw/master/software/LUA/init_and_setup/blinkLed.lua). Zapala on cyklicznie diodę LED2 na płytce.
 
 Jeżeli na płytce pracował jakiś program, należy wcześniej zrestartować moduł (przycisk Restart).
 Jeżeli używasz naszej wersji init.lua po restarcie zatrzymaj liczniki (przycisk tmr.stop). 
@@ -113,17 +114,24 @@ Sposobów konfiguracji modułu ESP2866 jest wiele. Najprostszy to skonfigurowani
 
 ![screenshot 526](https://cloud.githubusercontent.com/assets/13647476/9152198/fe454dda-3e1e-11e5-9e29-7fee81ace088.png)
 
-Przygotowaliśmy dla Ciebie bardziej uniwersalne rozwiązanie. Po restarcie modułu, dobrze by było aby program który napisałeś, automatycznie się uruchomił. Wystarczy nazwać go 'init.lua'. Problem pojawia się gdy program ma błędy i moduł sam się restartuje. Ciężko jest wtedy wyjść z takiej pętli. Przygotowaliśmy dla Ciebie wersję init.lua dzięki której będziesz mógł skonfigurować parametry WIFI oraz w wygodny sposób zatrzymasz moduł po restarcie. Program umożliwia też przejście w tryb konfiguracji przez WWW, ale o tym w kolejnej sekcji... Poniżej procedura jak załadować taki plik init.lua:
+Przygotowaliśmy dla Ciebie bardziej uniwersalne rozwiązanie. Po restarcie modułu, dobrze by było aby program który napisałeś, automatycznie się uruchomił. Wystarczy nazwać go 'init.lua'. Problem pojawia się gdy program ma błędy i moduł sam się restartuje. Ciężko jest wtedy wyjść z takiej pętli. Przygotowaliśmy dla Ciebie wersję init.lua dzięki której będziesz mógł skonfigurować parametry WIFI oraz w wygodny sposób zatrzymasz moduł po restarcie. Program umożliwia też przejście w tryb konfiguracji przez WWW, ale o tym w kolejnej sekcji... 
 
-* ściągnij z repozytorium plik [init.lua](https://github.com/funpam/esp/raw/master/software/LUA/init_and_setup/init.lua) oraz [createConfFile.lua](https://github.com/funpam/esp/raw/master/software/LUA/init_and_setup/createConfFile.lua) 
+Poniżej procedura jak załadować taki plik init.lua:
+
+* ściągnij z repozytorium plik [init.lua](https://github.com/funpam/esp/raw/master/software/LUA/init_and_setup/init.lua) oraz [createConfFile.lua](https://github.com/funpam/esp/raw/master/software/LUA/init_and_setup/createConfFile.lua) oraz [blinkLed.lua](https://github.com/funpam/esp/raw/master/software/LUA/init_and_setup/blinkLed.lua)
 * dowolnym edytorem tekstowym (np. [notepad++](https://notepad-plus-plus.org/download/)) zmień linie 9 i 10 w pliku createConfFile.lua, podając nazwę sieci WIFI i hasło.
 
 ```LUA
 file.writeline("ssidName") -- wifi ssid name
 file.writeline("wifi_password") -- wifi password
 ```
-* wgraj oba programy do modułu ESP (jak to zrobić opisano parę linijek wyżej)
+* wgraj 3 wymienione wyżej programy do modułu ESP (jak to zrobić opisano [parę linijek wyżej](https://github.com/funpam/esp/wiki#pod%C5%82%C4%85czenie-p%C5%82ytki-i-za%C5%82adowanie-programu))
 
+* uruchom raz program createConfFile.lua (komenda 'dofile'). Ten prosty programik stworzy plik tekstowy (conf.txt) z nazwą sieci WIFI i hasłem (otwartym tekstem! Jeżeli jesteś bardzo wrażliwy na bezpieczeństwo swojej sieci, stwórz dedykowaną sieć WIFI pod moduły ESP). 
+
+* upewnij się że złącze JP8 nie jest zwarte. Zrestartuj moduł (button 'Restart' w programie LuaLoader lub wyłącz na chwilę zasilanie). Po restarcie automatycznie wgra się plik init.lua, odczyta dane z pliku (conf.txt), połączy się z siecią WIFI oraz uruchomi program blinkLed.lua, który cyklicznie zapala diodę LED2 na płytce funpam.
+
+* po restarcie zobaczysz czy program prawidłowo namierzył Twoją sieć i udało mu się podłączyć. 
 ##Konfiguracja parametrów WIFI modułu ESP przez stronę WWW
 Już niebawem
 ##Pomiar temperatury
