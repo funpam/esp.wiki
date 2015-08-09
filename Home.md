@@ -157,7 +157,7 @@ Binary upload: C:\blinkLed.lua
 
 * upewnij się że złącze JP8 nie jest zwarte. Zrestartuj moduł (button 'Restart' w programie LuaLoader lub wyłącz na chwilę zasilanie). Po restarcie automatycznie wgra się plik init.lua, odczyta dane z pliku (conf.txt), połączy się z siecią WIFI oraz uruchomi program blinkLed.lua, który cyklicznie zapala diodę LED2 na płytce funpam.
 
-* po restarcie zobaczysz czy program prawidłowo namierzył Twoją sieć i udało mu się podłączyć. 
+* po restarcie zobaczysz czy program prawidłowo namierzył Twoją sieć i udało mu się podłączyć (zacznie cyklicznie świecić dioda LED2 na płytce)
 
 ##Konfiguracja parametrów WIFI modułu ESP przez stronę WWW
 Już niebawem
