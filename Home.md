@@ -126,7 +126,32 @@ Poniżej procedura jak załadować taki plik init.lua:
 file.writeline("ssidName") -- wifi ssid name
 file.writeline("wifi_password") -- wifi password
 ```
-* wgraj 3 wymienione wyżej programy do modułu ESP (jak to zrobić opisano [parę linijek wyżej](https://github.com/funpam/esp/wiki#pod%C5%82%C4%85czenie-p%C5%82ytki-i-za%C5%82adowanie-programu))
+* wgraj 3 wymienione wyżej programy do modułu ESP (jak to zrobić opisano [parę linijek wyżej](https://github.com/funpam/esp/wiki#pod%C5%82%C4%85czenie-p%C5%82ytki-i-za%C5%82adowanie-programu)).
+Powinieneś zobaczyć logi podobne to tych poniżej:
+
+```
+Binary upload: C:\createConfFile.lua
+> >>>>>> 
+584 bytes uploaded to createConfFile.lua
+> = node.heap()
+15264
+> uart.setup(0,9600,8,0,1,0)
+> > > 
+9 sierpień 2015  18:37:24
+Binary upload: C:\init.lua
+> >>>>>>>>>>>>> 
+1400 bytes uploaded to init.lua
+> = node.heap()
+15336
+> uart.setup(0,9600,8,0,1,0)
+> > > 
+9 sierpień 2015  18:37:49
+Binary upload: C:\blinkLed.lua
+> >>>>>>>> 
+756 bytes uploaded to blinkLed.lua
+> = node.heap()
+15400
+```
 
 * uruchom raz program createConfFile.lua (komenda 'dofile'). Ten prosty programik stworzy plik tekstowy (conf.txt) z nazwą sieci WIFI i hasłem (otwartym tekstem!) Jeżeli jesteś bardzo wrażliwy na bezpieczeństwo swojej sieci, stwórz dedykowaną sieć WIFI pod moduły ESP). 
 
