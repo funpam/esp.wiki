@@ -116,9 +116,13 @@ Sposobów konfiguracji modułu ESP2866 jest wiele. Najprostszy to skonfigurowani
 Przygotowaliśmy dla Ciebie bardziej uniwersalne rozwiązanie. Po restarcie modułu, dobrze by było aby program który napisałeś, automatycznie się uruchomił. Wystarczy nazwać go 'init.lua'. Problem pojawia się gdy program ma błędy i moduł sam się restartuje. Ciężko jest wtedy wyjść z takiej pętli. Przygotowaliśmy dla Ciebie wersję init.lua dzięki której będziesz mógł skonfigurować parametry WIFI oraz w wygodny sposób zatrzymasz moduł po restarcie. Program umożliwia też przejście w tryb konfiguracji przez WWW, ale o tym w kolejnej sekcji... Poniżej procedura jak załadować taki plik init.lua:
 
 * ściągnij z repozytorium plik [init.lua](https://github.com/funpam/esp/raw/master/software/LUA/init_and_setup/init.lua) oraz [createConfFile.lua](https://github.com/funpam/esp/raw/master/software/LUA/init_and_setup/createConfFile.lua) 
-* dowolnym edytorem tekstowym (np. [notepad++](https://notepad-plus-plus.org/download/)) zmień linie 9 i 10 w programie: createConfFile.lua
+* dowolnym edytorem tekstowym (np. [notepad++](https://notepad-plus-plus.org/download/)) zmień linie 9 i 10 w pliku createConfFile.lua, podając nazwę sieci WIFI i hasło.
 
-
+```LUA
+file.writeline("ssidName") -- wifi ssid name
+file.writeline("wifi_password") -- wifi password
+```
+* wgraj oba programy do modułu ESP (jak to zrobić opisano parę linijek wyżej)
 
 ##Konfiguracja parametrów WIFI modułu ESP przez stronę WWW
 Już niebawem
