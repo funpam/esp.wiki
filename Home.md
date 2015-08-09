@@ -96,6 +96,7 @@ Proces ładowania programu pokażemy na przykładzie programu [LuaLoader](http:/
 * Podłącz program LuaLoader do portu szeregowego (wybierz z menu opcję 'Connect')
 * Wybierz program który chcesz załadować wciskając przycisk Upload File...
 * Uruchom program wciskając przycisk dofile. 
+
 Potrenuj procedurę powyżej wgrywając plik [blinkLed.lua](https://github.com/funpam/esp/raw/master/software/LUA/init_and_setup/blinkLed.lua). Zapala on cyklicznie diodę LED2 na płytce.
 
 Jeżeli na płytce pracował jakiś program, należy wcześniej zrestartować moduł (przycisk Restart).
@@ -127,11 +128,12 @@ file.writeline("wifi_password") -- wifi password
 ```
 * wgraj 3 wymienione wyżej programy do modułu ESP (jak to zrobić opisano [parę linijek wyżej](https://github.com/funpam/esp/wiki#pod%C5%82%C4%85czenie-p%C5%82ytki-i-za%C5%82adowanie-programu))
 
-* uruchom raz program createConfFile.lua (komenda 'dofile'). Ten prosty programik stworzy plik tekstowy (conf.txt) z nazwą sieci WIFI i hasłem (otwartym tekstem! Jeżeli jesteś bardzo wrażliwy na bezpieczeństwo swojej sieci, stwórz dedykowaną sieć WIFI pod moduły ESP). 
+* uruchom raz program createConfFile.lua (komenda 'dofile'). Ten prosty programik stworzy plik tekstowy (conf.txt) z nazwą sieci WIFI i hasłem (otwartym tekstem!) Jeżeli jesteś bardzo wrażliwy na bezpieczeństwo swojej sieci, stwórz dedykowaną sieć WIFI pod moduły ESP). 
 
 * upewnij się że złącze JP8 nie jest zwarte. Zrestartuj moduł (button 'Restart' w programie LuaLoader lub wyłącz na chwilę zasilanie). Po restarcie automatycznie wgra się plik init.lua, odczyta dane z pliku (conf.txt), połączy się z siecią WIFI oraz uruchomi program blinkLed.lua, który cyklicznie zapala diodę LED2 na płytce funpam.
 
 * po restarcie zobaczysz czy program prawidłowo namierzył Twoją sieć i udało mu się podłączyć. 
+
 ##Konfiguracja parametrów WIFI modułu ESP przez stronę WWW
 Już niebawem
 ##Pomiar temperatury
