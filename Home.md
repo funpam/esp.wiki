@@ -97,10 +97,10 @@ Proces ładowania programu pokażemy na przykładzie programu [LuaLoader](http:/
 * Wybierz program który chcesz załadować wciskając przycisk Upload File...
 * Uruchom program wciskając przycisk dofile. 
 
-Potrenuj procedurę powyżej wgrywając plik [blinkLed.lua](https://github.com/funpam/esp/raw/master/software/LUA/init_and_setup/blinkLed.lua). Zapala on cyklicznie diodę LED2 na płytce.
+Przetestuj procedurę przedstawioną powyżej, wgrywając plik [blinkLed.lua](https://github.com/funpam/esp/raw/master/software/LUA/init_and_setup/blinkLed.lua). Zapala on cyklicznie diodę LED2 na płytce.
 
-Jeżeli na płytce pracował jakiś program, należy wcześniej zrestartować moduł (przycisk Restart).
-Jeżeli używasz naszej wersji init.lua po restarcie zatrzymaj liczniki (przycisk tmr.stop). 
+Jeżeli wcześniej był uruchomiony jakiś program, należy zrestartować moduł (przycisk Restart w LuaLoaderze).
+Jeżeli używasz naszej wersji init.lua, po restarcie zatrzymaj liczniki (przycisk tmr.stop). 
 
 ##Automatyczne uruchamianie programu
 Jeżeli chcesz aby Twój program został załadowany po restarcie modułu, nazwij go init.lua.
