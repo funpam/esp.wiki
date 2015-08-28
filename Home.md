@@ -160,7 +160,10 @@ Binary upload: C:\blinkLed.lua
 * po restarcie zobaczysz czy program prawidłowo namierzył Twoją sieć i udało mu się podłączyć (zacznie cyklicznie świecić dioda LED2 na płytce)
 
 ##Konfiguracja parametrów WIFI modułu ESP przez stronę WWW
-Już niebawem
+
+Moduł ESP2866 można łatwo podłączyć do lokalnej sieci WIFI. Trzeba podać jakoś nazwę sieci i hasło dostępu. Najłatwiej można to zrobić w kodzie programu. Poniżej zaprezentujemy alternatywne podejście. Za pomocą zwarcia zworki JP8 można uruchomić program init.lua w tryb konfiguracyjny. Wywoła on program setup.lua, w którym uruchomimy tymczasową sieć WIFI (moduł ESP2866 będzie pracował jako Access Point) oraz zestawimy serwer WWW z prostą stroną do konfiguracji docelowej sieci WIFI.
+
+
 ##Pomiar temperatury
 Już niebawem
 ##Przesyłanie danych telemetrycznych
