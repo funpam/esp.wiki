@@ -186,6 +186,14 @@ Jeżeli widzisz powtarzający się wielokrotnie komunikat: IP unavaiable, Waitin
 Wejdź jeszcze raz w tryb konfiguracji (JP8 zwarta) sprawdź czy dobrze wpisałeś nazwę sieci i hasło). Ta metoda zakłada również, że docelowy router WIFI ma włączony serwer DHCP (dynamiczne przydzielanie adresów IP).
 
 ##Pomiar temperatury
-Już niebawem
+Do pomiaru temperatury wykorzystamy popularny układ DS18B20:
+
+![sensor_ds18b20](https://cloud.githubusercontent.com/assets/13647476/9552055/7faefdda-4db5-11e5-8e75-09937cdc071f.jpg)
+
+Uruchomimy także serwer www z aktualną temperaturą.
+Procedura:
+* Przegraj do modułu ESP2866 trzy pliki: [ds18b20.lua](https://github.com/funpam/esp/raw/master/software/LUA/temperature/ds18b20.lua), [temp_via_web.lua](https://github.com/funpam/esp/raw/master/software/LUA/temperature/temp_via_web.lua), [init.lua](https://github.com/funpam/esp/raw/master/software/LUA/temperature/init.lua)
+
+
 ##Przesyłanie danych telemetrycznych
 Już niebawem
