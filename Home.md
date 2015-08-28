@@ -194,6 +194,24 @@ Uruchomimy także serwer www z aktualną temperaturą.
 Procedura:
 * Przegraj do modułu ESP2866 trzy pliki: [ds18b20.lua](https://github.com/funpam/esp/raw/master/software/LUA/temperature/ds18b20.lua), [temp_via_web.lua](https://github.com/funpam/esp/raw/master/software/LUA/temperature/temp_via_web.lua), [init.lua](https://github.com/funpam/esp/raw/master/software/LUA/temperature/init.lua)
 
+* Programy mogą być także uruchamiane w postaci skompilowanej (zabierają wtedy mniej zasobów). Biblioteka do obsługi ds18B20 jest zasobożerna, dlatego należy ją wcześniej skompilować. W oknie programu lualoader wybierz program ds18b20.lua i wciśnij przycisk "compile". Jak na screenie poniżej: 
+
+![screenshot 543](https://cloud.githubusercontent.com/assets/13647476/9552214/a995a54e-4db6-11e5-89ae-fdd4b01425f5.png) 
+
+* Podłącz układ DS18B20 do złącza JP2 na płytce FUNPAM: Popatrz na napisy na układzie DS18B20. Pierwsza nóżkę z lewej stroyn podłącz do pinu GND na JP2, środkową do pinu 1-Wire, prawą do pinu +3,3V
+
+* Zrestartuj moduł (wyłącz na chwilę zasilanie)
+
+Obserwuj konsolę, jeżeli prawidłowo skonfigurowałeś sieć WIFI to program init.lua podłaczy się do Twojej lokalnej sieci. Zobaczysz również link który należy uruchomić w przeglądarce www:
+"Open this url to read temperature  http://adres.ip.nadany.espkowi"
+
+![screenshot 544](https://cloud.githubusercontent.com/assets/13647476/9552353/ac010b10-4db7-11e5-943b-eb96fb41b178.png)
+
+Na otwartej stronie pojawi się odczytana temperatura:
+
+![screenshot 542](https://cloud.githubusercontent.com/assets/13647476/9552401/041711fa-4db8-11e5-9e7e-818f3355efb4.png)
+
+Właśnie odczytałeś temperaturę przez WWW!
 
 ##Przesyłanie danych telemetrycznych
 Już niebawem
