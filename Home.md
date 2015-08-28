@@ -87,7 +87,7 @@ Po ok. minucie firmware powinien się wgrać.
 ##Podłączenie płytki i załadowanie programu
 Proces ładowania programu pokażemy na przykładzie programu [LuaLoader](http://benlo.com/esp8266/) to ściągnięcia [z tej strony](http://benlo.com/esp8266/LuaLoader.zip)
 
-* Upewnij się że konwerter jest podłączony do złacza JP3 , płytka jest zasilana, złącze JP1 jest rozwarte. Port szeregowy od konwertera USB/UART nie jest używany przez inny program (np. firmware loader).
+* Upewnij się że konwerter jest podłączony do złącza JP3 , płytka jest zasilana, złącze JP1 jest rozwarte. Port szeregowy od konwertera USB/UART nie jest używany przez inny program (np. firmware loader).
 * Uruchom program LuaLoader
 
 ![screenshot 525](https://cloud.githubusercontent.com/assets/13647476/9152194/c66d5358-3e1e-11e5-9ad7-89d60b2e760d.png)
@@ -178,13 +178,12 @@ Poniżej procedura jak to zrobić:
 * Rozewrzyj złącze JP08
 * Zrestartuj moduł
 
-Program setup.lua zapisał dane do sieci w pliku tekstowym na module ESP. Po restarcie program init.lua odczyta te dane i będzie próbował się połączyć wcześniej zdefiniowanej sieci WIFI. Na konsoli prawidłowy komunikat będzie wyglądał tak:
+Program setup.lua zapisał dane do sieci w pliku tekstowym na module ESP. Po restarcie program init.lua odczyta je i będzie próbował się połączyć do sieci WIFI. Na konsoli prawidłowe komunikaty wyglądają tak:
 
 ![screenshot 541](https://cloud.githubusercontent.com/assets/13647476/9542759/1106e55a-4d74-11e5-837f-0fc2238f22e7.png)
 
-Jeżeli widzisz powtarzający się komunikat: IP unavaiable, Waiting...
+Jeżeli widzisz powtarzający się wielokrotnie komunikat: IP unavaiable, Waiting... to coś poszło nie tak.
 Wejdź jeszcze raz w tryb konfiguracji (JP8 zwarta) sprawdź czy dobrze wpisałeś nazwę sieci i hasło). Ta metoda zakłada również, że docelowy router WIFI ma włączony serwer DHCP (dynamiczne przydzielanie adresów IP).
-
 
 ##Pomiar temperatury
 Już niebawem
