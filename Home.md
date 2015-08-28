@@ -173,9 +173,17 @@ Poniżej procedura jak to zrobić:
 * Podłącz się przeglądarką www pod adres: http://192.168.4.1
 * Wpisz nazwę i hasło sieci WIFI do której moduł ESP2866 będzie się starał połączyć po restarcie
 * Zapisz zmiany
+![screenshot 540](https://cloud.githubusercontent.com/assets/13647476/9542725/a8e8f44a-4d73-11e5-8a29-051aba2c53ae.png)
 
+* Rozewrzyj złącze JP08
+* Zrestartuj moduł
 
+Program setup.lua zapisał dane do sieci w pliku tekstowym na module ESP. Po restarcie program init.lua odczyta te dane i będzie próbował się połączyć wcześniej zdefiniowanej sieci WIFI. Na konsoli prawidłowy komunikat będzie wyglądał tak:
 
+![screenshot 541](https://cloud.githubusercontent.com/assets/13647476/9542759/1106e55a-4d74-11e5-837f-0fc2238f22e7.png)
+
+Jeżeli widzisz powtarzający się komunikat: IP unavaiable, Waiting...
+Wejdź jeszcze raz w tryb konfiguracji (JP8 zwarta) sprawdź czy dobrze wpisałeś nazwę sieci i hasło). Ta metoda zakłada również, że docelowy router WIFI ma włączony serwer DHCP (dynamiczne przydzielanie adresów IP).
 
 
 ##Pomiar temperatury
