@@ -161,7 +161,21 @@ Binary upload: C:\blinkLed.lua
 
 ##Konfiguracja parametrów WIFI modułu ESP przez stronę WWW
 
-Moduł ESP2866 można łatwo podłączyć do lokalnej sieci WIFI. Trzeba podać jakoś nazwę sieci i hasło dostępu. Najłatwiej można to zrobić w kodzie programu. Poniżej zaprezentujemy alternatywne podejście. Za pomocą zwarcia zworki JP8 można uruchomić program init.lua w tryb konfiguracyjny. Wywoła on program setup.lua, w którym uruchomimy tymczasową sieć WIFI (moduł ESP2866 będzie pracował jako Access Point) oraz zestawimy serwer WWW z prostą stroną do konfiguracji docelowej sieci WIFI.
+Moduł ESP2866 można łatwo podłączyć do lokalnej sieci WIFI. Trzeba jednak jakoś podać nazwę sieci i hasło dostępu. Najszybciej można zapisać dane bezpośrednio w kodzie programu. Poniżej zaprezentujemy alternatywne podejście. Za pomocą zwarcia zworki JP8 można uruchomić program init.lua w tryb konfiguracyjny. Wywoła on program setup.lua, w którym uruchomimy tymczasową sieć WIFI (moduł ESP2866 będzie pracował jako Access Point) oraz zestawimy serwer WWW z prostą stroną do konfiguracji docelowej sieci WIFI.
+Poniżej procedura jak to zrobić:
+* Przegraj program [init.lua](https://github.com/funpam/esp/raw/master/software/LUA/init_and_setup/init.lua) (jeżeli go jeszcze nie masz)
+* Przegraj program [setup.lua](https://github.com/funpam/esp/raw/master/software/LUA/init_and_setup/setup.lua) na płytkę.
+* Zewrzyj zworkę JP8 na płytce FUNPAM
+* Zrestartuj moduł ESP (np. wyłącz na chwilę zasilanie)
+* Wyszukaj na komputerze sieci WIFI o nazwie: ESP_ciagcyfr   
+![screenshot 539](https://cloud.githubusercontent.com/assets/13647476/9542600/7d528d6a-4d72-11e5-9e70-4f855a73e895.png)
+* Podłącz się do tej sieci. Standardowe hasło to: "1234567890", (możesz je zmienić modyfikując kod setup.lua)
+* Podłącz się przeglądarką www pod adres: http://192.168.4.1
+* Wpisz nazwę i hasło sieci WIFI do której moduł ESP2866 będzie się starał połączyć po restarcie
+* Zapisz zmiany
+
+
+
 
 
 ##Pomiar temperatury
