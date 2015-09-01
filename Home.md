@@ -228,6 +228,25 @@ W każdym kanale (channel) można gromadzić dane z maksymalnie 8 źródeł.
 
 ![screenshot 547](https://cloud.githubusercontent.com/assets/13647476/9615002/beb023cc-50f5-11e5-968c-4619ec69f929.png)
 
-Trzeba skopiować string z pola key aby dodać go potem w kodzie programu.
+Trzeba skopiować string z pola "key" aby dodać go potem w kodzie programu.
 
-* Przegrać na kartę FUNPAM programy: 
+* Podłączyć czujnik temperatury (dallas DS18B20) do płytki FUNPAM jak w poprzednim przykładzie.
+
+* Skopiować na lokalny dysk program: [thingspeak_temperature.lua](https://github.com/funpam/esp/raw/master/software/LUA/thingspeak/thingspeak_temperature.lua) i wpisać prawidłowy API KEY do zapisu (jak go zdobyć opisano wyżej)
+
+```LUA
+thingspeakKey="XE8TZ74P34CXQKCZ" --put here your thinkspeak.com key 
+```
+
+* Przegrać na kartę FUNPAM programy: [init.lua](https://github.com/funpam/esp/raw/master/software/LUA/thingspeak/init.lua) oraz program: thingspeak_temperature.lua ze zaktualizowanym API KEY.
+
+* Zrestartować moduł ESP2866.
+
+Niektóre wersje czujnika DS18B20 źle podawały temperaturę przy pierwszym pomiarze, dlatego w programie [thingspeak_temperature.lua](https://github.com/funpam/esp/raw/master/software/LUA/thingspeak/thingspeak_temperature.lua) ignorowany jest pierwszy odczyt temperatury.
+
+Zbierane dane można oglądać bezpośrednio na stronie kanału np: https://thingspeak.com/channels/33997
+
+![screenshot 548](https://cloud.githubusercontent.com/assets/13647476/9615597/7e10a19e-50f9-11e5-87be-3c33577ab598.png)
+
+Jest też dostępne API oraz rozszerzenia https://thingspeak.com/apps pozwalające wykorzystać zebrane dane w bardziej zaawansowany sposób.
+
