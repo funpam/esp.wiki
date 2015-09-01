@@ -214,4 +214,20 @@ Na otwartej stronie pojawi się odczytana temperatura:
 Właśnie odczytałeś temperaturę przez WWW!
 
 ##Przesyłanie danych telemetrycznych
-Już niebawem
+Coś naprawdę ciekawego. Bez większych nakładów  za pomocą karty [FUNPAM] i serwisu https://thingspeak.com/ można zbierać dane np. o temperaturze. Poniżej procedura:
+
+* Pierwszym krokiem jest stworzenie sobie konta na https://thingspeak.com/users/sign_up Proces ten jest standardowy. 
+* Następnym etapem jest stworzenie kanału gdzie będzie można rejestrować dane. Z menu Channels, wybieramy My Channels a tam wybieramy: New Channel
+
+![screenshot 545](https://cloud.githubusercontent.com/assets/13647476/9614802/523a6c6c-50f4-11e5-8034-1303f0caeb6d.png)
+
+W każdym kanale (channel) można gromadzić dane z maksymalnie 8 źródeł. 
+![screenshot 546](https://cloud.githubusercontent.com/assets/13647476/9614931/391e132c-50f5-11e5-8360-36b54de000c9.png)
+
+* Aby można było dane poprawnie przesłać, należy znać tzw API KEY. Po stworzeniu kanału, można go odczytać wchodząc w dany kanał i w zakładkę API Keys:
+
+![screenshot 547](https://cloud.githubusercontent.com/assets/13647476/9615002/beb023cc-50f5-11e5-968c-4619ec69f929.png)
+
+Trzeba skopiować string z pola key aby dodać go potem w kodzie programu.
+
+* Przegrać na kartę FUNPAM programy: 
